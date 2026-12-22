@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+{% block content %}
+<section>
+  <h1>Register a person</h1>
+  <video id="video" autoplay playsinline muted></video>
+  <form id="form">
+    <label>Student ID <input name="student_id" required maxlength="30"></label>
+    <label>Name <input name="name" required maxlength="80"></label>
+    <label class="check"><input type="checkbox" required> This person agrees to their face data being stored on this computer</label>
+    <button>Take 20 photos</button>
+  </form>
+  <p id="status" role="status">Move your head slightly while the photos are taken.</p>
+</section>
+<section>
+  <h2>Registered people</h2>
+  <table><thead><tr><th>ID</th><th>Name</th><th>Photos</th><th></th></tr></thead><tbody id="rows"></tbody></table>
+</section>
+{% endblock %}
+{% block script %}<script src="{{ url_for('static', filename='register.js') }}"></script>{% endblock %}

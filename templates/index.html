@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+{% block content %}
+<section>
+  <h1>Mark attendance</h1>
+  <video id="video" autoplay playsinline muted></video>
+  <p id="status" role="status">Press Start and look at the camera.</p>
+  <button id="start">Start</button>
+</section>
+<section>
+  <h2>Attendance list</h2>
+  <label>Date <input type="date" id="day"></label>
+  <a id="export" href="#">Download CSV</a>
+  <table><thead><tr><th>ID</th><th>Name</th><th>Time</th></tr></thead><tbody id="rows"></tbody></table>
+</section>
+{% endblock %}
+{% block script %}<script src="{{ url_for('static', filename='attendance.js') }}"></script>{% endblock %}

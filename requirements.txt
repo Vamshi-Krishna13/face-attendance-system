@@ -1,0 +1,4 @@
+Flask>=3.0,<4
+numpy>=1.26
+# Version 4 is needed: version 5 no longer includes the Haar cascade files.
+opencv-contrib-python>=4.9,<5
